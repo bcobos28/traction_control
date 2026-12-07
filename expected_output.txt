@@ -1,14 +1,14 @@
-Scenario                F pls R pls Front m/s  Rear m/s   Rear deg     Slip  Status
-Parked                      0     0      0.00      0.00        0.0        -  LOW SPEED
-Creeping                    2     4      0.81      1.62       30.0        -  LOW SPEED
-Steady grip                24    24      9.74      9.74      180.0     0.0%  NORMAL
-Small speed mismatch       24    26      9.74     10.55      195.0     8.3%  NORMAL
-One-window spike           24    32      9.74     12.99      240.0    33.3%  PENDING
-Spike clears               24    24      9.74      9.74      180.0     0.0%  NORMAL
-Slip starts                24    30      9.74     12.17      225.0    25.0%  PENDING
-Slip continues             24    32      9.74     12.99      240.0    33.3%  WHEEL SLIP
-Rear sample missing        24    -1         -         -          -        -  SENSOR INVALID
-Slip after dropout         24    32      9.74     12.99      240.0    33.3%  PENDING
-Slip confirmed again       24    32      9.74     12.99      240.0    33.3%  WHEEL SLIP
-Traction recovers          24    24      9.74      9.74      180.0     0.0%  NORMAL
-Front sample missing       -1    24         -         -          -        -  SENSOR INVALID
+Scenario             F pls   R pls| Front m/s|  Rear m/s|   Rear deg|   Slip %  Status
+Parked                   0       0|      0.00|      0.00|        0.0|        -  STOPPED
+Creeping                 2       4|      0.81|      1.62|       30.0|        -  LOW SPEED
+Steady grip             24      24|      9.74|      9.74|      180.0|     0.0%  OK
+Small speed mismatch    24      26|      9.74|     10.55|      195.0|     8.3%  OK
+One-window spike        24      32|      9.74|     12.99|      240.0|    33.3%  POTENTIAL SLIP
+Spike clears            24      24|      9.74|      9.74|      180.0|     0.0%  OK
+Slip starts             24      30|      9.74|     12.17|      225.0|    25.0%  POTENTIAL SLIP
+Slip continues          24      32|      9.74|     12.99|      240.0|    33.3%  * SLIPPING *
+Rear sample missing     24      -1         -         -          -        -  SENSOR INVALID
+Slip after dropout      24      32|      9.74|     12.99|      240.0|    33.3%  POTENTIAL SLIP
+Slip confirmed again    24      32|      9.74|     12.99|      240.0|    33.3%  * SLIPPING *
+Traction recovers       24      24|      9.74|      9.74|      180.0|     0.0%  OK
+Front sample missing    -1      24         -         -          -        -  SENSOR INVALID
